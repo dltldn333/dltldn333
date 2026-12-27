@@ -3,7 +3,7 @@ Just Architect
 
 ## Author of
 #### AI Agents
-<a href="https://github.com/dltldn333/maestro"><img src="/badges/maestro.svg" height="28" alt="Maestro"></a>
+<a href="https://github.com/maestro-IADE/maestro"><img src="/badges/maestro.svg" height="28" alt="Maestro"></a>
 <a href="https://github.com/daepilot/daepilot"><img src="/badges/daepilot.svg" height="28" alt="daepilot"></a>
 
 #### Web Graphics
